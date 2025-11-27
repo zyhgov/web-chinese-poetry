@@ -1,3 +1,4 @@
+# ============== 通用忽略 ==============
 # Logs
 logs
 *.log
@@ -7,18 +8,44 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Dependencies
+node_modules/
+.pnpm-debug.log
+.yarn/
+
+# Build outputs
 dist
 dist-ssr
-*.local
+.cache/
+.vite/
+.temp/
+build/
+coverage/
 
-# Editor directories and files
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editor & OS
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
+Thumbs.db
+*.sw?
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
-*.sw?
+
+# ============== JSON 策略 ==============
+# 忽略所有 .json（安全起见）
+*.json
+
+# 但明确保留项目数据目录
+!package.json
+!package-lock.json
+!pnpm-lock.yaml
+!yarn.lock
+!public/data/**/*.json
