@@ -1,0 +1,31 @@
+# 中华诗词库 robots.txt
+
+# 允许所有搜索引擎爬取
+User-agent: *
+Allow: /
+
+# 禁止爬取特定目录
+Disallow: /admin/
+Disallow: /private/
+
+# 指定 sitemap 位置
+Sitemap: https://chinese-poetry.zyhorg.cn/sitemap.xml
+
+# 指定抓取频率和首选域
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# 其他常见爬虫
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogoubot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
